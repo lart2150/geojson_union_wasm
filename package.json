@@ -1,0 +1,6 @@
+{
+    "type": "module",
+    "devDependencies": {
+        "@turf/union": "^7.3.1"
+    }
+}
